@@ -1,0 +1,12 @@
+newmtl merah_body
+Kd 0.760 0.140 0.160
+
+newmtl chrome
+Kd 0.820 0.840 0.860
+
+newmtl gelap
+Kd 0.140 0.140 0.160
+
+newmtl gauge
+Kd 0.950 0.950 0.920
+

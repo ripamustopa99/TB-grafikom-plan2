@@ -1,0 +1,24 @@
+newmtl kulit
+Kd 0.780 0.580 0.440
+
+newmtl rambut
+Kd 0.120 0.100 0.090
+
+newmtl kaos
+Kd 0.580 0.600 0.620
+
+newmtl celemek
+Kd 0.100 0.100 0.120
+
+newmtl logo_putih
+Kd 0.940 0.940 0.940
+
+newmtl celana
+Kd 0.180 0.200 0.250
+
+newmtl sepatu
+Kd 0.120 0.120 0.120
+
+newmtl kacamata
+Kd 0.080 0.080 0.080
+

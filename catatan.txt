@@ -1,0 +1,93 @@
+================================================================
+CATATAN PROYEK - MINIATUR INTERIOR TOKO BELIKOPI (LANTAI 1)
+Tugas Akhir Mata Kuliah Grafik Komputer (OpenGL / FreeGLUT)
+================================================================
+
+1. PENJELASAN ISI FOLDER & FILE UTAMA
+----------------------------------------------------------------
+- main.cpp
+  Kode sumber (program utama) versi FINAL yang berisi seluruh
+  struktur ruangan, pencahayaan, animasi, kontrol keyboard, dan
+  komentar penjelasan di setiap fungsi.
+
+- stb_image.h
+  Library eksternal (cukup 1 file header, tanpa install) yang
+  berfungsi untuk membaca gambar tekstur berformat PNG agar bisa
+  ditempelkan ke objek 3D di OpenGL.
+
+- assets/
+  Folder berisi bahan-bahan aset eksternal yang sudah jadi:
+  * assets/tekstur/ : Gambar PNG untuk lantai keramik, keramik
+    kasir, panel dinding belakang, rolling door krem, pintu kasir
+    putih horizontal, layar POS laptop, neon belikopi, stiker
+    jendela ("pesan di sini." & "ambil di sini."), serta teks
+    transparan dinding kiri ("belikopi.") & kanan ("#belikopibarukamu").
+  * assets/model/   : Model 3D (.obj + .mtl) untuk objek kompleks:
+    barista bercelemek, mesin kopi espresso, tanaman/bunga pot,
+    dan 2 pengunjung duduk (bermata, bermulut, 1 berkacamata).
+
+- belikopi_baru.exe
+  File hasil kompilasi (program siap jalan) dari main.cpp versi
+  terbaru di folder utama.
+
+- progres/
+  Folder berisi 3 tahapan perkembangan proyek yang dibangun dari
+  basis kode yang SAMA (bertahap tanpa ganti objek):
+  * progres/pertemuan2/ (belikopi_p2.exe)    : Bangunan lantai 1,
+    5 tiang, rolling door sliding, semua meja/kursi/bangku, kipas,
+    & ruang kasir lengkap dari primitif OpenGL (warna polos, belum
+    ada model .OBJ & tekstur PNG).
+  * progres/pertemuan3/ (belikopi_p3.exe)    : Lanjutan langsung
+    dari Pertemuan 2 — memanggil seluruh model .OBJ (barista, mesin
+    kopi, bunga + ember siram, 5 pengunjung duduk), mengaktifkan
+    animasi kipas inersia & tengok kiri-kanan, serta kamera POV 2
+    jalan-jalan (semua objek sudah 100% lengkap, masih polos).
+  * progres/pertemuan4/ (belikopi_final.exe) : Versi FINAL lengkap
+    dengan tekstur PNG (stb_image.h), kaca jendela, teks dinding
+    tanpa kotak, MSAA & mipmap garis halus, serta tombol M untuk
+    pilih & geser-putar objek luar <-> objek kasir + collision.
+
+- catatan.txt
+  File catatan panduan ini.
+
+
+2. PEMBAGIAN TUGAS TIM
+----------------------------------------------------------------
+- DADANG : Ruangan (lantai, dinding, 5 tiang tulangan, plafon,
+           neon belakang), pencahayaan & lampu plafon, serta
+           rolling door sliding krem.
+- NESYA  : Kursi & meja pengunjung (bundar, stool, kotak besar,
+           kursi cafe, 2 bangku balok statis), orang duduk, dan
+           kipas angin dinding bulat berjaring.
+- RIPA   : Full isi ruang kasir (dinding kasir, pintu geser putih,
+           jendela kaca, meja L, laptop, box donat + donat 3D,
+           botol sirup, gelas kopi, kursi kasir, mesin kopi,
+           barista, bunga & ember penyiram).
+
+
+3. CARA KOMPILASI ULANG (MINGW G++ / FREEGLUT)
+----------------------------------------------------------------
+Buka terminal di folder proyek, lalu jalankan:
+  g++ main.cpp -o belikopi_baru.exe -lfreeglut -lopengl32 -lglu32 -Wall
+
+
+4. RINGKASAN KONTROL KEYBOARD (VERSI FINAL)
+----------------------------------------------------------------
+- 1 / 2        : Ganti POV Kamera (1 = Luar sudut kiri atas,
+                 2 = Manusia jalan-jalan di dalam toko)
+- Panah        : Putar kamera (POV 1) / Menoleh (POV 2)
+- W / S / A / D: Jalan di dalam toko (aktif di POV 2)
+- + / -        : Zoom masuk / keluar (POV 1)
+- M            : Pindah mode pilih objek (LUAR <-> DALAM KASIR)
+- N / B        : Pilih objek berikutnya / sebelumnya
+- I / K / J / L: Geser objek terpilih (dengan deteksi tabrakan)
+- Q / E        : Putar objek terpilih
+- C            : Semua lampu nyala / mati bersamaan
+- F            : Semua kipas nyala / mati (melambat realistis)
+- R            : Buka / tutup rolling door sliding krem
+- P            : Buka / tutup pintu geser ruang kasir
+- O            : Buka / tutup box donat di meja kasir
+- G            : Siram bunga depan kasir pakai ember
+- H            : Tampilkan ulang panduan kontrol di console
+- ESC          : Keluar program
+================================================================

@@ -1,0 +1,15 @@
+newmtl tangkai
+Kd 0.160 0.420 0.180
+
+newmtl daun_tua
+Kd 0.120 0.460 0.180
+
+newmtl daun_muda
+Kd 0.220 0.580 0.240
+
+newmtl kelopak
+Kd 0.960 0.820 0.280
+
+newmtl putik
+Kd 0.850 0.420 0.120
+
